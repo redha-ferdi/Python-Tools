@@ -1,0 +1,43 @@
+{
+  "before_count": 4,
+  "after_count": 4,
+  "added": [
+    {
+      "asset_id": "A005",
+      "hostname": "demo-api01",
+      "environment": "production",
+      "owner": "Application",
+      "status": "active"
+    }
+  ],
+  "removed": [
+    {
+      "asset_id": "A004",
+      "hostname": "demo-legacy01",
+      "environment": "test",
+      "owner": "Infra",
+      "status": "retiring"
+    }
+  ],
+  "changed": [
+    {
+      "asset_id": "A002",
+      "changes": {
+        "owner": {
+          "before": "DBA",
+          "after": "Data"
+        }
+      }
+    },
+    {
+      "asset_id": "A003",
+      "changes": {
+        "environment": {
+          "before": "test",
+          "after": "recette"
+        }
+      }
+    }
+  ],
+  "unchanged_count": 1
+}

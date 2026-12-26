@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-01-15T12:00:00+00:00",
+  "by_priority": {
+    "P1": {
+      "total": 2,
+      "open": 1,
+      "resolved": 1,
+      "breached_open": 1,
+      "breached_resolved": 0,
+      "mttr_hours": 3.0,
+      "target_hours": 4,
+      "resolved_within_sla_pct": 100.0
+    },
+    "P2": {
+      "total": 1,
+      "open": 0,
+      "resolved": 1,
+      "breached_open": 0,
+      "breached_resolved": 1,
+      "mttr_hours": 10.0,
+      "target_hours": 8,
+      "resolved_within_sla_pct": 0.0
+    },
+    "P3": {
+      "total": 1,
+      "open": 1,
+      "resolved": 0,
+      "breached_open": 0,
+      "breached_resolved": 0,
+      "mttr_hours": null,
+      "target_hours": 24,
+      "resolved_within_sla_pct": null
+    },
+    "P4": {
+      "total": 1,
+      "open": 0,
+      "resolved": 1,
+      "breached_open": 0,
+      "breached_resolved": 0,
+      "mttr_hours": 34.0,
+      "target_hours": 72,
+      "resolved_within_sla_pct": 100.0
+    }
+  },
+  "total": 5,
+  "open": 2,
+  "resolved": 3,
+  "mttr_hours": 15.67,
+  "breached_open": 1
+}

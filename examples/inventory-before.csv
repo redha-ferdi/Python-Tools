@@ -1,0 +1,5 @@
+asset_id,hostname,environment,owner,status
+A001,demo-app01,production,Infra,active
+A002,demo-db01,production,DBA,active
+A003,demo-test01,test,Application,active
+A004,demo-legacy01,test,Infra,retiring
