@@ -1,5 +1,11 @@
 # Python Tools | Redha Ferdi
 
+<!-- pinkred:identity:start -->
+**pinkred Python Automation Lab — Redha Ferdi**
+
+*Automatisation IT · Exploitation, supervision et reporting*
+<!-- pinkred:identity:end -->
+
 Automatisation IT • Data quality • Reporting opérationnel • Supervision
 
 Une boîte à outils Python indépendante des projets Cloud, VMware, SOC et interopérabilité de mon portfolio. Elle est conçue pour illustrer des tâches transverses du BUILD & RUN : comparer des inventaires, mesurer des SLA, vérifier des services explicitement autorisés et contrôler la capacité disque locale.
@@ -50,6 +56,8 @@ Voir le [guide](docs/usage.md) pour les schémas de fichiers, hypothèses et lim
 Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
 
 La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
 <!-- pinkred:signature:end -->
