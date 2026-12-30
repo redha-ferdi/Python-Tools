@@ -1,10 +1,8 @@
 # Python Tools | Redha Ferdi
 
-<!-- pinkred:identity:start -->
 **pinkred Python Automation Lab — Redha Ferdi**
 
 *Automatisation IT · Exploitation, supervision et reporting*
-<!-- pinkred:identity:end -->
 
 Automatisation IT • Data quality • Reporting opérationnel • Supervision
 
@@ -48,16 +46,12 @@ Le vérificateur ne découvre aucun actif, ne fait pas de scan réseau, ne suit 
 
 ## Données
 
-Les fichiers exemples sont entièrement fictifs. L'objectif est de montrer des outils de démonstration, pas de revendiquer leur utilisation chez un ancien employeur. Ne pas publier des inventaires ou exports réels ; les fichiers générés peuvent être sensibles.
+Les fichiers exemples sont entièrement fictifs. Les outils illustrent des tâches d'exploitation et d'automatisation sur données de démonstration. Ne pas publier des inventaires ou exports réels ; les fichiers générés peuvent être sensibles.
 
 Voir le [guide](docs/usage.md) pour les schémas de fichiers, hypothèses et limites. Tests automatiques GitHub Actions inclus.
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue.
 
 **Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->
